@@ -5,7 +5,7 @@ import OMAReductions.R_Erdos677_erdos_677_R2_H2_R1_H1_R1_H2_R1_H2_R1_H2_R1
 -- H1 := forall m n, 300 < m -> m <= 600 -> 9 <= n -> n + 5 <= m ->
 --   (m + 1) * (m + 2) * (m + 3) * (m + 4) * (m + 5) != 6 * ((n + 1) * (n + 2) * (n + 3) * (n + 4) * (n + 5))
 -- Method: bracketing between consecutive values of fiveProduct, verified by kernel computation.
--- The same argument proves hypothesis H2 of the same reduction (600 < m).
+-- (Hypothesis H2 of the same reduction, 600 < m, is not covered here: there n is unbounded.)
 
 private def fiveProduct (n : Nat) : Nat :=
   (n + 1) * (n + 2) * (n + 3) * (n + 4) * (n + 5)
